@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920" />
+  <title>Amphenol LTW — The Key of Success</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #071018;
+      --navy-2: #0d1a28;
+      --panel: rgba(16, 32, 48, 0.72);
+      --gold: #c9a46a;
+      --gold-soft: #e4c990;
+      --teal: #4db6a8;
+      --teal-dim: #2a7a72;
+      --white: #f4efe6;
+      --mute: #9aa6b4;
+      --line: rgba(201, 164, 106, 0.28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: var(--navy);
+      color: var(--white);
+      font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .stage {
+      width: 1920px;
+      height: 1080px;
+      position: relative;
+      background:
+        radial-gradient(900px 520px at 18% 18%, rgba(201, 164, 106, 0.10), transparent 58%),
+        radial-gradient(800px 480px at 86% 72%, rgba(77, 182, 168, 0.10), transparent 55%),
+        linear-gradient(180deg, #0a1520 0%, #071018 55%, #050c12 100%);
+      padding: 48px 64px 40px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stage::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid var(--line);
+      pointer-events: none;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand {
+      letter-spacing: 0.38em;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .meta {
+      letter-spacing: 0.28em;
+      font-size: 11px;
+      color: var(--mute);
+      text-transform: uppercase;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 48px;
+      padding: 28px 0 26px;
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 72px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      line-height: 0.92;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--gold-soft);
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      text-align: right;
+      color: #c8d0d8;
+      font-size: 17px;
+      line-height: 1.45;
+      font-weight: 400;
+    }
+
+    .hero-copy strong {
+      color: var(--gold-soft);
+      font-weight: 600;
+    }
+
+    .ranking {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 10px 22px;
+      align-items: center;
+      margin-bottom: 28px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ranking-label {
+      letter-spacing: 0.26em;
+      font-size: 11px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .bars {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .bar {
+      display: grid;
+      grid-template-columns: 36px 1fr 220px;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .bar .n {
+      font-size: 12px;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+    }
+
+    .track {
+      height: 10px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+
+    .fill {
+      height: 100%;
+      border-radius: 99px;
+    }
+
+    .fill.a { width: 100%; background: linear-gradient(90deg, #8a6a32, #e4c990); }
+    .fill.b { width: 72%; background: linear-gradient(90deg, #3c5368, #9eb0c2); }
+    .fill.c { width: 48%; background: linear-gradient(90deg, #2a3948, #6d7d8c); }
+
+    .bar .name {
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #d7dde4;
+    }
+
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      min-height: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 28px 30px 24px;
+      display: flex;
+      flex-direction: column;
+      backdrop-filter: blur(10px);
+    }
+
+    .card.gold { border-top: 3px solid var(--gold); }
+    .card.teal { border-top: 3px solid var(--teal); }
+
+    .kicker {
+      letter-spacing: 0.28em;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .card.gold .kicker { color: var(--gold); }
+    .card.teal .kicker { color: var(--teal); }
+
+    h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 38px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      color: #c5ccd4;
+      font-size: 15.5px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .customers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: auto;
+    }
+
+    .cust {
+      padding: 16px 16px 14px;
+      background: rgba(0,0,0,0.22);
+      border: 1px solid rgba(255,255,255,0.06);
+      min-height: 168px;
+    }
+
+    .cust.vip {
+      border-color: rgba(201, 164, 106, 0.45);
+      box-shadow: inset 0 0 0 1px rgba(201, 164, 106, 0.08);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      margin-bottom: 10px;
+    }
+
+    .vip .badge {
+      color: #1a1408;
+      background: var(--gold);
+      font-weight: 700;
+    }
+
+    .guest .badge {
+      color: #c5ccd4;
+      background: rgba(255,255,255,0.08);
+    }
+
+    .cust h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .cust p {
+      color: var(--mute);
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    .tactics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .tactic {
+      padding: 14px 14px 12px;
+      background: rgba(0,0,0,0.22);
+      border: 1px solid rgba(77, 182, 168, 0.18);
+    }
+
+    .tactic .n {
+      color: var(--teal);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      margin-bottom: 6px;
+    }
+
+    .tactic strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .target {
+      margin-top: auto;
+      padding: 16px 18px;
+      background: linear-gradient(90deg, rgba(77, 182, 168, 0.16), rgba(201, 164, 106, 0.12));
+      border: 1px solid rgba(77, 182, 168, 0.28);
+    }
+
+    .target .kicker {
+      color: var(--gold-soft);
+      margin-bottom: 4px;
+    }
+
+    .target p {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 28px;
+      font-style: italic;
+      color: var(--white);
+    }
+
+    footer {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+      position: relative;
+      z-index: 1;
+      color: #c8d0d8;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+
+    footer strong { color: var(--gold-soft); }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <header>
+      <div class="brand">Amphenol LTW</div>
+      <div class="meta">Strategy Key Visual  ·  Good Service  //  LOB</div>
+    </header>
+
+    <section class="hero">
+      <h1>The Key of <em>Success</em></h1>
+      <p class="hero-copy">
+        A very customized, focused organization.<br />
+        <strong>Good service to the customer</strong> is the key of success so far —
+        and the strategy we continue.
+      </p>
+    </section>
+
+    <section class="ranking">
+      <div class="ranking-label">Success<br />Factors</div>
+      <div class="bars">
+        <div class="bar">
+          <span class="n">01</span>
+          <div class="track"><div class="fill a"></div></div>
+          <span class="name">Good Service</span>
+        </div>
+        <div class="bar">
+          <span class="n">02</span>
+          <div class="track"><div class="fill b"></div></div>
+          <span class="name">Amphenol Brand</span>
+        </div>
+        <div class="bar">
+          <span class="n">03</span>
+          <div class="track"><div class="fill c"></div></div>
+          <span class="name">Product Portfolio</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card gold">
+        <div class="kicker">Pillar One  ·  Relationship</div>
+        <h2>Good Service</h2>
+        <p class="lead">
+          Continue the good-service strategy — but not to all.
+          Resources are limited. Distinguish who is, was, and will be
+          a long-term friend from who is only passing by.
+        </p>
+        <div class="customers">
+          <div class="cust vip">
+            <span class="badge">Category I</span>
+            <h3>Long-term Friends</h3>
+            <p>Priority service, full attention, protected resources. The customers we stay with — and who stay with us.</p>
+          </div>
+          <div class="cust guest">
+            <span class="badge">Passing By</span>
+            <h3>Guests</h3>
+            <p>Standard handling. Welcome, but not the place we concentrate scarce service capacity.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card teal">
+        <div class="kicker">Pillar Two  ·  Parallel Line</div>
+        <h2>LOB</h2>
+        <p class="lead">
+          A must-go strategy because of company size.
+          LOB runs parallel to good service — it means
+          <strong style="color:#8fe0d4">efficiency and effectiveness</strong>.
+          It must never disturb Category I customers.
+        </p>
+        <div class="tactics">
+          <div class="tactic">
+            <div class="n">01</div>
+            <strong>Resource efficiency</strong>
+          </div>
+          <div class="tactic">
+            <div class="n">02</div>
+            <strong>Broader view</strong>
+          </div>
+          <div class="tactic">
+            <div class="n">03</div>
+            <strong>Market sensitivity</strong>
+          </div>
+          <div class="tactic">
+            <div class="n">04</div>
+            <strong>Emerging markets</strong>
+          </div>
+        </div>
+        <div class="target">
+          <div class="kicker">Strategic Target</div>
+          <p>Find more long-term friends.</p>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>LOB must not disturb Category I — <strong>resource and attention stay protected</strong>.</span>
+      <span>Two parallel lines. One destination.</span>
+    </footer>
+  </div>
+</body>
+</html>
